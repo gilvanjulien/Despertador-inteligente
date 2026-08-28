@@ -1,0 +1,6 @@
+{
+  "name": "Despertador & Rotina Inteligente",
+  "description": "Despertador inteligente com agendamento automático por tela desligada, hora falante TTS, tarefas com lembretes, lista de compras e escalas 12x36 e 6x1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
